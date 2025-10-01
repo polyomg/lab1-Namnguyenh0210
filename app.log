@@ -1,0 +1,77 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------------< poly.edu:Lab1 >----------------------------
+[INFO] Building Lab1 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.4:run (default-cli) > test-compile @ Lab1 >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ Lab1 ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ Lab1 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ Lab1 ---
+[INFO] skip non existing resourceDirectory /Users/nam.nguyenh/Documents/Zalo Received Files/JAVAWEB_FPT/SOF3022_/Lab1/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ Lab1 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.3.4:run (default-cli) < test-compile @ Lab1 <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.4:run (default-cli) @ Lab1 ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2025-09-30T12:52:19.087+07:00  INFO 58437 --- [Lab1] [  restartedMain] poly.edu.Lab1Application                 : Starting Lab1Application using Java 17.0.11 with PID 58437 (/Users/nam.nguyenh/Documents/Zalo Received Files/JAVAWEB_FPT/SOF3022_/Lab1/target/classes started by nam.nguyenh in /Users/nam.nguyenh/Documents/Zalo Received Files/JAVAWEB_FPT/SOF3022_/Lab1)
+2025-09-30T12:52:19.088+07:00  INFO 58437 --- [Lab1] [  restartedMain] poly.edu.Lab1Application                 : No active profile set, falling back to 1 default profile: "default"
+2025-09-30T12:52:19.108+07:00  INFO 58437 --- [Lab1] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-30T12:52:19.108+07:00  INFO 58437 --- [Lab1] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-30T12:52:19.498+07:00  INFO 58437 --- [Lab1] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-30T12:52:19.505+07:00  INFO 58437 --- [Lab1] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-30T12:52:19.505+07:00  INFO 58437 --- [Lab1] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2025-09-30T12:52:19.526+07:00  INFO 58437 --- [Lab1] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-30T12:52:19.527+07:00  INFO 58437 --- [Lab1] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 417 ms
+2025-09-30T12:52:19.603+07:00 DEBUG 58437 --- [Lab1] [  restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 7 mappings in 'requestMappingHandlerMapping'
+2025-09-30T12:52:19.625+07:00 DEBUG 58437 --- [Lab1] [  restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-09-30T12:52:19.634+07:00 DEBUG 58437 --- [Lab1] [  restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-30T12:52:19.645+07:00 DEBUG 58437 --- [Lab1] [  restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-30T12:52:19.680+07:00  INFO 58437 --- [Lab1] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-30T12:52:19.692+07:00  INFO 58437 --- [Lab1] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-30T12:52:19.696+07:00  INFO 58437 --- [Lab1] [  restartedMain] poly.edu.Lab1Application                 : Started Lab1Application in 0.761 seconds (process running for 0.966)
+2025-09-30T12:52:19.995+07:00  INFO 58437 --- [Lab1] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-30T12:52:19.995+07:00  INFO 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-30T12:52:19.995+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-09-30T12:52:19.995+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-09-30T12:52:19.995+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-09-30T12:52:19.996+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@66d6a8cb
+2025-09-30T12:52:19.996+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@421d7b2
+2025-09-30T12:52:19.996+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-09-30T12:52:19.996+07:00  INFO 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-30T12:52:20.000+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/poly/hello", parameters={}
+2025-09-30T12:52:20.005+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to poly.edu.controller.HelloController#hello()
+2025-09-30T12:52:20.013+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2025-09-30T12:52:20.081+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-30T12:52:23.250+07:00  INFO 58437 --- [Lab1] [nio-8080-exec-3] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [g_state={"i_l":0}] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2025-09-30T12:52:23.257+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/poly/hello", parameters={}
+2025-09-30T12:52:23.258+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to poly.edu.controller.HelloController#hello()
+2025-09-30T12:52:23.263+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2025-09-30T12:52:23.272+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-30T12:52:26.315+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/login/form", parameters={}
+2025-09-30T12:52:26.318+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to poly.edu.controller.AuthController#form()
+2025-09-30T12:52:26.321+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2025-09-30T12:52:26.360+07:00 DEBUG 58437 --- [Lab1] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
